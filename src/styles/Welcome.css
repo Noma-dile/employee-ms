@@ -1,0 +1,76 @@
+/* src/styles/Welcome.css */
+
+.welcome-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url('https://www.invisus.com/wp-content/uploads/Attracting_Retaining_Employees-1024x683.jpeg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.welcome-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.welcome-content {
+  text-align: center;
+  background-color: rgba(22, 36, 71, 0.8);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  z-index: 2;
+}
+
+.welcome-content h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #4db8ff;
+}
+
+.welcome-content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.login-options {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.login-btn {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: #fff;
+  background-color: #1f4068;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.login-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.login-btn.admin {
+  background-color: #002D62;
+}
+
+.login-btn.employee {
+  background-color: #00a896;
+}

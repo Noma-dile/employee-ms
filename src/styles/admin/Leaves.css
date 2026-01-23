@@ -1,0 +1,48 @@
+.leaves-container {
+  padding: 2rem;
+}
+
+.leaves-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+}
+
+.leaves-table th,
+.leaves-table td {
+  border: 1px solid #ddd;
+  padding: 0.8rem;
+  text-align: left;
+}
+
+.leaves-table th {
+  background-color: #f2f2f2;
+}
+
+.status {
+  padding: 0.3rem 0.6rem;
+  border-radius: 5px;
+  color: white;
+}
+
+.status.approved {
+  background-color: #4caf50;
+}
+
+.status.pending {
+  background-color: #ff9800;
+}
+
+.status.rejected {
+  background-color: #f44336;
+}
+
+.action-btn.approve {
+  background-color: #4caf50;
+  color: white;
+}
+
+.action-btn.reject {
+  background-color: #f44336;
+  color: white;
+}

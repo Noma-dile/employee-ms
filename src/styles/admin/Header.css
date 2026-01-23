@@ -1,0 +1,30 @@
+/* src/styles/admin/Header.css */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #00a896;
+  color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header-left span {
+  font-size: 1.2rem;
+}
+
+.logout-btn {
+  padding: 8px 15px;
+  background-color: #fff;
+  color: #00a896;
+  border: 1px solid #00a896;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #00a896;
+  color: #fff;
+}

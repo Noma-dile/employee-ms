@@ -1,0 +1,41 @@
+.employee-login-container {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+}
+
+.employee-login-container .login-form {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.employee-login-container h2 {
+  color: #fff;
+}
+
+.employee-login-container .input-group label {
+  color: #eee;
+}
+
+.employee-login-container .input-group input {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.employee-login-container .input-group input::placeholder {
+  color: #ddd;
+}
+
+.employee-login-container .login-button {
+  background-color: #8e44ad;
+  border: none;
+}
+
+.employee-login-container .login-button:hover {
+  background-color: #9b59b6;
+}
+
+.employee-login-container .back-link a {
+  color: #eee;
+}
