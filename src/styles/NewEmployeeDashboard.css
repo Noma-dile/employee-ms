@@ -1,0 +1,79 @@
+/* src/styles/NewEmployeeDashboard.css */
+.dashboard-container {
+    padding: 20px;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logout-btn {
+    padding: 10px 20px;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.dashboard-widgets {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto; /* Adds horizontal scrolling if widgets overflow */
+}
+
+.widget {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    flex: 1; /* Allows widgets to grow and fill the space */
+    min-width: 300px; /* Ensures a minimum width for each widget */
+}
+
+.clock-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.clock-in {
+    background-color: #4CAF50;
+}
+
+.clock-out {
+    background-color: #f44336;
+}
+
+.clock-in-time {
+    font-style: italic;
+    color: #666;
+}
+
+.submit-leave-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #008CBA;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}

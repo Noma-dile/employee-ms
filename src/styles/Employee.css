@@ -1,0 +1,25 @@
+/* src/styles/Employee.css */
+
+/* Apply the background to the entire body for employee-related pages */
+body.employee-page {
+  background-image: url('https://www.vitec-aloc.com/media/oyznofpq/eika-boligkreditt.jpg?width=888&height=500&rnd=133010533031870000');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Keeps the background stationary on scroll */
+  margin: 0;
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+/* Apply the dark overlay to the entire body */
+body.employee-page::before {
+  content: '';
+  position: fixed; /* Ensures overlay covers the entire viewport */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: -1; /* Places the overlay behind all content */
+}

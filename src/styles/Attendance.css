@@ -1,0 +1,27 @@
+.attendance-container {
+  padding: 20px;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.attendance-table th, .attendance-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.attendance-table th {
+  font-weight: bold;
+}
+
+.attendance-table tbody tr:nth-child(even) {
+  background-color: transparent;
+}
+
+.attendance-table tbody tr:hover {
+  background-color: transparent;
+}

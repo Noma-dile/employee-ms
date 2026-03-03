@@ -1,41 +1,111 @@
+/* src/styles/EmployeeLogin.css */
 .employee-login-container {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url('https://www.invisus.com/wp-content/uploads/Attracting_Retaining_Employees-1024x683.jpeg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
-.employee-login-container .login-form {
-  background-color: rgba(255, 255, 255, 0.1);
+.employee-login-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+.login-form {
+  width: 400px;
+  padding: 50px;
+  background: rgba(20, 39, 74, 0.85);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+  color: #fff;
+  z-index: 2;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
 }
 
-.employee-login-container h2 {
+.login-form h2 {
+  margin-bottom: 40px;
+  font-size: 2rem;
+  font-weight: 600;
   color: #fff;
 }
 
-.employee-login-container .input-group label {
-  color: #eee;
+.input-group {
+  margin-bottom: 25px;
+  text-align: left;
 }
 
-.employee-login-container .input-group input {
-  background-color: rgba(255, 255, 255, 0.2);
-  color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.3);
+.input-group label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: #ccc;
 }
 
-.employee-login-container .input-group input::placeholder {
-  color: #ddd;
+.input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #a9a9a9 !important;
+  border-radius: 8px !important;
+  background-color: #d3d3d3 !important; /* Changed to light grey */
+  color: #000 !important;
+  font-size: 1rem !important;
+  transition: background-color 0.3s, border-color 0.3s;
 }
 
-.employee-login-container .login-button {
-  background-color: #8e44ad;
+.input-group input::placeholder {
+  color: #555 !important;
+}
+
+.input-group input:focus {
+  background-color: #bfbfbf !important; /* A slighly darker grey on focus */
+  border-color: #888888 !important;
+  outline: none !important;
+  color: #000 !important;
+}
+
+.login-button {
+  width: 100%;
+  padding: 15px;
   border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
 }
 
-.employee-login-container .login-button:hover {
-  background-color: #9b59b6;
+.login-button:hover {
+  background-color: #0056b3;
 }
 
-.employee-login-container .back-link a {
-  color: #eee;
+.back-link {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.back-link a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.back-link a:hover {
+  color: #fff;
+  text-decoration: underline;
 }

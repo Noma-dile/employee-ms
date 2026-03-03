@@ -1,0 +1,85 @@
+/* src/styles/Notifications.css */
+
+.notifications-container {
+  padding: 2rem;
+  animation: fadeIn 0.5s ease-in-out;
+  color: white; /* This will make all text white */
+}
+
+.notifications-container h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.notification-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.notification-item {
+  display: flex;
+  align-items: center;
+  background-color: var(--card-bg);
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  border-left: 5px solid;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.notification-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.status-approved {
+  border-color: #2ecc71;
+}
+
+.status-pending {
+  border-color: #f39c12;
+}
+
+.status-rejected {
+  border-color: #e74c3c;
+}
+
+.notification-icon {
+  font-size: 2rem;
+  margin-right: 1.5rem;
+}
+
+.notification-content p {
+  margin: 0.3rem 0;
+  color: white;
+}
+
+.notification-content strong {
+  color: white;
+  font-weight: 600;
+}
+
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.status-approved .status-badge {
+  background-color: #2ecc71;
+}
+
+.status-pending .status-badge {
+  background-color: #f39c12;
+}
+
+.status-rejected .status-badge {
+  background-color: #e74c3c;
+}

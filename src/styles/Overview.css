@@ -1,0 +1,86 @@
+.overview-container {
+  padding: 10px;
+}
+
+.overview-column-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.widget {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  color: #333;
+  display: flex;
+  flex-direction: column;
+}
+
+.attendance-widget {
+  width: 100%;
+}
+
+/* This new class will hold the visualization */
+.visualization-container {
+  width: 100%;
+  flex-grow: 1;
+  min-height: 300px; /* Ensure a minimum height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.notification-widget {
+  text-align: center;
+  width: 100%;
+}
+
+.notification-count {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #555;
+}
+
+.summary-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  padding: 15px;
+}
+
+.summary-card {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  flex: 1;
+  margin: 0 5px;
+}
+
+.summary-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #413ea0;
+}
+
+.summary-label {
+  font-size: 1rem;
+  color: #555;
+}
+
+.chart-selector-container {
+  margin-bottom: 15px;
+}
+
+.chart-selector {
+  padding: 8px 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
